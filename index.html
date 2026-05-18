@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food ordering</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f6fa;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        /* Card design */
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+            transition: 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Title */
+        .card h1 {
+            font-size: 18px;
+            margin: 0 0 10px 0;
+            color: #222;
+        }
+
+        /* Category tag */
+        .card p:nth-child(2) {
+            display: inline-block;
+            padding: 4px 10px;
+            background: #e0f0ff;
+            color: #0077ff;
+            border-radius: 20px;
+            font-size: 12px;
+            margin: 5px 0;
+        }
+
+        /* Price */
+        .card p:nth-child(3) {
+            font-size: 16px;
+            font-weight: bold;
+            margin: 10px 0;
+            color: #2d3436;
+        }
+
+        /* Button */
+        .btn {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #ff6b6b, #ff4757);
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: linear-gradient(135deg, #ff4757, #e84118);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="nav-btn">
+        
+    </div>
+
+    <div class="container"></div>
+
+
+
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
